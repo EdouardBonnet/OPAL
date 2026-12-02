@@ -399,19 +399,37 @@ a {
 .meetings {
   display: grid;
   grid-template-columns: minmax(12rem, 1fr) 2fr;
-  align-items: end;
+  align-items: start;
   gap: 2rem;
-  min-height: 22rem;
 }
 
-.placeholder {
-  margin: 0 0 0.45rem;
-  padding-top: 1rem;
+.meeting {
   border-top: 1px solid var(--line);
-  color: var(--muted);
-  font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+}
+
+.meeting h3 {
+  margin: 1rem 0 1.5rem;
+  font-size: 1rem;
+}
+
+.meeting-talks {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+  padding-left: 1.5rem;
+  font-size: 0.85rem;
+}
+
+.meeting-talks p {
+  margin: 0.3rem 0 0;
+  font-family: Baskerville, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: clamp(1.15rem, 1.8vw, 1.5rem);
+  line-height: 1.25;
+}
+
+.meeting-talks a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
 }
 
 .publications {
@@ -533,11 +551,6 @@ a {
 
   .meetings {
     grid-template-columns: 1fr;
-  }
-
-  .meetings {
-    align-content: space-between;
-    min-height: 19rem;
   }
 
   .publication-title {
